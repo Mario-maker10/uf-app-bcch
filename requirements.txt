@@ -1,0 +1,6 @@
+streamlit
+bcchapi
+pandas
+numpy
+plotly
+scikit-learn
